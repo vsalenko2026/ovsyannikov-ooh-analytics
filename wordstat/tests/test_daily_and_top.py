@@ -94,6 +94,29 @@ class TestTop(DailyCase):
         self.assertEqual(summary["nested"], 2 * 3 * 3)
         self.assertEqual(summary["associations"], 2 * 3 * 2)
 
+    def test_nested_phrase_without_count_becomes_zero(self):
+        """GetTop иногда отдаёт запрос без count — это ноль, а не падение."""
+        region = next(r for r in self.cfg.resolved_regions())
+        record = {
+            "meta": {"region_name": region.name, "region_type": region.type,
+                     "fetched_at": "2026-12-02T16:00:00+00:00"},
+            "request": {"phrase": self.cfg.phrases[0], "regions": [region.region_id],
+                        "devices": ["DEVICE_ALL"]},
+            "response": {
+                "results": [
+                    {"phrase": "овсянников мыло жидкое", "count": "7"},
+                    {"phrase": "овсянников мыло без count"},
+                ],
+                "associations": [{"phrase": "мыло ручной работы"}],
+                "totalCount": "42",
+            },
+        }
+        rows = top_mod.to_rows(self.cfg, [record])
+        by = {r["nested_phrase"]: r["count"] for r in rows}
+        self.assertEqual(by["овсянников мыло жидкое"], 7)
+        self.assertEqual(by["овсянников мыло без count"], 0)
+        self.assertEqual(by["мыло ручной работы"], 0)
+
     def test_csv_columns(self):
         _, out = self.export()
         with (out / "wordstat_top.csv").open(encoding="utf-8-sig") as handle:

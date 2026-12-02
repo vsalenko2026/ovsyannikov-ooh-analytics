@@ -157,7 +157,12 @@ def to_rows(cfg, records: list[dict]) -> list[dict]:
                         "kind": kind,
                         "rank": rank,
                         "nested_phrase": item["phrase"],
-                        "count": int(item["count"]),
+                        # GetTop иногда отдаёт запрос без count — впервые на
+                        # неделе 2026-11-25, около 4% точек. Поле пропадает
+                        # одно, phrase на месте. Пропуск читается как ноль,
+                        # иначе сборка топа валится с KeyError и блокирует
+                        # остаток прогона.
+                        "count": int(item.get("count") or 0),
                         "total_count": "" if total is None else int(total),
                         "_order": order.get(region_name, 999),
                     }
