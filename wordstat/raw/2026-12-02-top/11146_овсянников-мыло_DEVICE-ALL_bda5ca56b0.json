@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T09:13:37+00:00",
+    "region_name": "Саратовская область",
+    "region_type": "campaign"
+  },
+  "request": {
+    "phrase": "овсянников мыло",
+    "regions": [
+      "11146"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 50
+  },
+  "response": {
+    "results": [
+      {
+        "phrase": "гель мыло овсянников"
+      },
+      {
+        "phrase": "овсянников мыло"
+      },
+      {
+        "phrase": "овсянников мыло для рук"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "гель для умывания",
+        "count": "1764"
+      },
+      {
+        "phrase": "bioderma sensibio gel moussant",
+        "count": "30"
+      },
+      {
+        "phrase": "циновит гель для умывания",
+        "count": "10"
+      },
+      {
+        "phrase": "марсельское мыло",
+        "count": "9"
+      },
+      {
+        "phrase": "крыса моется с мылом",
+        "count": "5"
+      },
+      {
+        "phrase": "celimax dual barrier mild gel cleanser",
+        "count": "11"
+      },
+      {
+        "phrase": "аравия гель для умывания",
+        "count": "42"
+      },
+      {
+        "phrase": "bioderma sebium gel moussant",
+        "count": "13"
+      },
+      {
+        "phrase": "доместос гель",
+        "count": "22"
+      },
+      {
+        "phrase": "себиум гель для умывания",
+        "count": "5"
+      },
+      {
+        "phrase": "можно ли умываться дегтярным мылом",
+        "count": "6"
+      }
+    ]
+  }
+}
