@@ -1,0 +1,96 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:15:48+00:00",
+    "region_name": "Вологодская область",
+    "region_type": "campaign"
+  },
+  "request": {
+    "phrase": "ovsyannikovsoap",
+    "regions": [
+      "10853"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 50
+  },
+  "response": {
+    "totalCount": "1",
+    "results": [
+      {
+        "phrase": "ovsyannikovsoap",
+        "count": "1"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru",
+        "count": "1"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "ты моя",
+        "count": "33476"
+      },
+      {
+        "phrase": "армяк",
+        "count": "62"
+      },
+      {
+        "phrase": "пассия это",
+        "count": "45"
+      },
+      {
+        "phrase": "давай со мной за звездами",
+        "count": "103"
+      },
+      {
+        "phrase": "бессарабия это",
+        "count": "48"
+      },
+      {
+        "phrase": "никах это",
+        "count": "465"
+      },
+      {
+        "phrase": "нука все вместе 8сезон",
+        "count": "2"
+      },
+      {
+        "phrase": "анчоусы что это такое",
+        "count": "36"
+      },
+      {
+        "phrase": "упячка",
+        "count": "12"
+      },
+      {
+        "phrase": "мацерация это",
+        "count": "15"
+      },
+      {
+        "phrase": "единственная моя",
+        "count": "457"
+      },
+      {
+        "phrase": "мы живем под собою не чуя страны",
+        "count": "15"
+      },
+      {
+        "phrase": "никах что это",
+        "count": "120"
+      },
+      {
+        "phrase": "анчутка",
+        "count": "96"
+      },
+      {
+        "phrase": "anikv",
+        "count": "86"
+      },
+      {
+        "phrase": "армяк это",
+        "count": "12"
+      }
+    ]
+  }
+}

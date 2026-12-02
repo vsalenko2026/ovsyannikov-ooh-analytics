@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:15:52+00:00",
+    "region_name": "Тульская область",
+    "region_type": "control"
+  },
+  "request": {
+    "phrase": "ovsyannikovsoap",
+    "regions": [
+      "10832"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 50
+  },
+  "response": {
+    "totalCount": "2",
+    "results": [
+      {
+        "phrase": "ovsyannikovsoap",
+        "count": "2"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru",
+        "count": "2"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "ты моя",
+        "count": "39966"
+      },
+      {
+        "phrase": "армяк",
+        "count": "41"
+      },
+      {
+        "phrase": "пассия это",
+        "count": "83"
+      },
+      {
+        "phrase": "давай со мной за звездами",
+        "count": "118"
+      },
+      {
+        "phrase": "бессарабия это",
+        "count": "32"
+      },
+      {
+        "phrase": "никах это",
+        "count": "526"
+      },
+      {
+        "phrase": "нука все вместе 8сезон",
+        "count": "6"
+      },
+      {
+        "phrase": "анчоусы что это такое",
+        "count": "27"
+      },
+      {
+        "phrase": "упячка",
+        "count": "29"
+      },
+      {
+        "phrase": "мацерация это",
+        "count": "34"
+      },
+      {
+        "phrase": "единственная моя",
+        "count": "658"
+      },
+      {
+        "phrase": "мы живем под собою не чуя страны",
+        "count": "17"
+      },
+      {
+        "phrase": "никах что это",
+        "count": "134"
+      },
+      {
+        "phrase": "анчутка что это",
+        "count": "5"
+      },
+      {
+        "phrase": "анчутка",
+        "count": "55"
+      },
+      {
+        "phrase": "anikv",
+        "count": "74"
+      },
+      {
+        "phrase": "армяк это",
+        "count": "13"
+      }
+    ]
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:16:58+00:00",
+    "region_name": "Курганская область",
+    "region_type": "control"
+  },
+  "request": {
+    "phrase": "овсянников купить",
+    "regions": [
+      "11158"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 200
+  },
+  "response": {
+    "totalCount": "1",
+    "results": [
+      {
+        "phrase": "овсянников купить",
+        "count": "1"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "купля продажа",
+        "count": "6217"
+      },
+      {
+        "phrase": "я покупаю",
+        "count": "490"
+      },
+      {
+        "phrase": "изт маркет",
+        "count": "1"
+      },
+      {
+        "phrase": "равновесная цена это",
+        "count": "6"
+      },
+      {
+        "phrase": "цена это",
+        "count": "1627"
+      },
+      {
+        "phrase": "наши цены",
+        "count": "96"
+      },
+      {
+        "phrase": "b2b продажи это",
+        "count": "9"
+      },
+      {
+        "phrase": "i shop",
+        "count": "345"
+      },
+      {
+        "phrase": "отдел продаж",
+        "count": "224"
+      },
+      {
+        "phrase": "моя цена",
+        "count": "305"
+      },
+      {
+        "phrase": "лиды в продажах что это",
+        "count": "1"
+      },
+      {
+        "phrase": "b2c продажи что это",
+        "count": "2"
+      },
+      {
+        "phrase": "розничная цена это",
+        "count": "18"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:16:08+00:00",
+    "region_name": "Тульская область",
+    "region_type": "control"
+  },
+  "request": {
+    "phrase": "ovsyannikov",
+    "regions": [
+      "10832"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 50
+  },
+  "response": {
+    "totalCount": "1",
+    "results": [
+      {
+        "phrase": "ovsyannikov",
+        "count": "1"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "ashnikko",
+        "count": "28"
+      },
+      {
+        "phrase": "кгшники",
+        "count": "1"
+      },
+      {
+        "phrase": "щаница",
+        "count": "11"
+      },
+      {
+        "phrase": "анюков",
+        "count": "6"
+      },
+      {
+        "phrase": "анастасян",
+        "count": "1020"
+      },
+      {
+        "phrase": "пюник",
+        "count": "59"
+      },
+      {
+        "phrase": "irynakournikova",
+        "count": "6"
+      },
+      {
+        "phrase": "чнковский",
+        "count": "1"
+      },
+      {
+        "phrase": "яишницу",
+        "count": "15"
+      },
+      {
+        "phrase": "armik",
+        "count": "1"
+      },
+      {
+        "phrase": "евгеника",
+        "count": "629"
+      },
+      {
+        "phrase": "янико",
+        "count": "25"
+      }
+    ]
+  }
+}

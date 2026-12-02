@@ -1,0 +1,112 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:15:46+00:00",
+    "region_name": "Новосибирская область",
+    "region_type": "campaign"
+  },
+  "request": {
+    "phrase": "ovsyannikovsoap",
+    "regions": [
+      "11316"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 50
+  },
+  "response": {
+    "totalCount": "1",
+    "results": [
+      {
+        "phrase": "ovsyannikovsoap",
+        "count": "1"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru",
+        "count": "1"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru крем",
+        "count": "1"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru мыло",
+        "count": "1"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru мыло крем",
+        "count": "1"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "ты моя",
+        "count": "88069"
+      },
+      {
+        "phrase": "армяк",
+        "count": "121"
+      },
+      {
+        "phrase": "пассия это",
+        "count": "109"
+      },
+      {
+        "phrase": "давай со мной за звездами",
+        "count": "250"
+      },
+      {
+        "phrase": "бессарабия это",
+        "count": "84"
+      },
+      {
+        "phrase": "никах это",
+        "count": "1176"
+      },
+      {
+        "phrase": "нука все вместе 8сезон",
+        "count": "14"
+      },
+      {
+        "phrase": "анчоусы что это такое",
+        "count": "48"
+      },
+      {
+        "phrase": "упячка",
+        "count": "62"
+      },
+      {
+        "phrase": "мацерация это",
+        "count": "41"
+      },
+      {
+        "phrase": "единственная моя",
+        "count": "1387"
+      },
+      {
+        "phrase": "мы живем под собою не чуя страны",
+        "count": "33"
+      },
+      {
+        "phrase": "никах что это",
+        "count": "291"
+      },
+      {
+        "phrase": "анчутка что это",
+        "count": "7"
+      },
+      {
+        "phrase": "анчутка",
+        "count": "99"
+      },
+      {
+        "phrase": "anikv",
+        "count": "121"
+      },
+      {
+        "phrase": "армяк это",
+        "count": "30"
+      }
+    ]
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:16:47+00:00",
+    "region_name": "Костромская область",
+    "region_type": "campaign"
+  },
+  "request": {
+    "phrase": "овсянников купить",
+    "regions": [
+      "10699"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 200
+  },
+  "response": {
+    "totalCount": "1",
+    "results": [
+      {
+        "phrase": "миша купи косметику овсянников",
+        "count": "1"
+      },
+      {
+        "phrase": "овсянников косметика купить",
+        "count": "1"
+      },
+      {
+        "phrase": "овсянников купить",
+        "count": "1"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "missha",
+        "count": "53"
+      },
+      {
+        "phrase": "монастырская травница мазь цена",
+        "count": "75"
+      },
+      {
+        "phrase": "михаил антонов журналист",
+        "count": "1"
+      },
+      {
+        "phrase": "новости от михаила онуфриенко",
+        "count": "19"
+      },
+      {
+        "phrase": "макияж няшки пинтерест",
+        "count": "5"
+      },
+      {
+        "phrase": "missha bb cream",
+        "count": "4"
+      },
+      {
+        "phrase": "тональный крем missha",
+        "count": "11"
+      }
+    ]
+  }
+}

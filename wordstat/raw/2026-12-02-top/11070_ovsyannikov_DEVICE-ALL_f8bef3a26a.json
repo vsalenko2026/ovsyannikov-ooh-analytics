@@ -1,0 +1,78 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:16:08+00:00",
+    "region_name": "Кировская область",
+    "region_type": "control"
+  },
+  "request": {
+    "phrase": "ovsyannikov",
+    "regions": [
+      "11070"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 50
+  },
+  "response": {
+    "results": [
+      {
+        "phrase": "ovsyannikov"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "ashnikko",
+        "count": "33"
+      },
+      {
+        "phrase": "щаница",
+        "count": "4"
+      },
+      {
+        "phrase": "анюков",
+        "count": "6"
+      },
+      {
+        "phrase": "анастасян",
+        "count": "967"
+      },
+      {
+        "phrase": "пюник",
+        "count": "25"
+      },
+      {
+        "phrase": "irynakournikova",
+        "count": "3"
+      },
+      {
+        "phrase": "а4няня",
+        "count": "3"
+      },
+      {
+        "phrase": "1сник",
+        "count": "1"
+      },
+      {
+        "phrase": "чнковский",
+        "count": "1"
+      },
+      {
+        "phrase": "яишницу",
+        "count": "10"
+      },
+      {
+        "phrase": "armik",
+        "count": "3"
+      },
+      {
+        "phrase": "евгеника",
+        "count": "421"
+      },
+      {
+        "phrase": "янико",
+        "count": "4"
+      }
+    ]
+  }
+}

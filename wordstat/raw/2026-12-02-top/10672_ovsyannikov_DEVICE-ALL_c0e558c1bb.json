@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:15:57+00:00",
+    "region_name": "Воронежская область",
+    "region_type": "campaign"
+  },
+  "request": {
+    "phrase": "ovsyannikov",
+    "regions": [
+      "10672"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 50
+  },
+  "response": {
+    "totalCount": "2",
+    "results": [
+      {
+        "phrase": "ovsyannikov",
+        "count": "2"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "ashnikko",
+        "count": "45"
+      },
+      {
+        "phrase": "кгшники",
+        "count": "1"
+      },
+      {
+        "phrase": "щаница",
+        "count": "6"
+      },
+      {
+        "phrase": "анюков",
+        "count": "19"
+      },
+      {
+        "phrase": "анастасян",
+        "count": "1579"
+      },
+      {
+        "phrase": "пюник",
+        "count": "36"
+      },
+      {
+        "phrase": "irynakournikova",
+        "count": "13"
+      },
+      {
+        "phrase": "а4няня",
+        "count": "2"
+      },
+      {
+        "phrase": "1сник",
+        "count": "7"
+      },
+      {
+        "phrase": "чнковский",
+        "count": "3"
+      },
+      {
+        "phrase": "яишницу",
+        "count": "28"
+      },
+      {
+        "phrase": "armik",
+        "count": "3"
+      },
+      {
+        "phrase": "евгеника",
+        "count": "875"
+      },
+      {
+        "phrase": "янико",
+        "count": "8"
+      }
+    ]
+  }
+}

@@ -1,0 +1,108 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:15:53+00:00",
+    "region_name": "Кировская область",
+    "region_type": "control"
+  },
+  "request": {
+    "phrase": "ovsyannikovsoap",
+    "regions": [
+      "11070"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 50
+  },
+  "response": {
+    "totalCount": "3",
+    "results": [
+      {
+        "phrase": "ovsyannikovsoap",
+        "count": "3"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru",
+        "count": "3"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru крем",
+        "count": "1"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru мыло",
+        "count": "1"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru мыло крем",
+        "count": "1"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "ты моя",
+        "count": "30026"
+      },
+      {
+        "phrase": "армяк",
+        "count": "64"
+      },
+      {
+        "phrase": "пассия это",
+        "count": "54"
+      },
+      {
+        "phrase": "давай со мной за звездами",
+        "count": "125"
+      },
+      {
+        "phrase": "бессарабия это",
+        "count": "57"
+      },
+      {
+        "phrase": "никах это",
+        "count": "429"
+      },
+      {
+        "phrase": "нука все вместе 8сезон",
+        "count": "1"
+      },
+      {
+        "phrase": "анчоусы что это такое",
+        "count": "15"
+      },
+      {
+        "phrase": "упячка",
+        "count": "12"
+      },
+      {
+        "phrase": "мацерация это",
+        "count": "25"
+      },
+      {
+        "phrase": "единственная моя",
+        "count": "531"
+      },
+      {
+        "phrase": "мы живем под собою не чуя страны",
+        "count": "49"
+      },
+      {
+        "phrase": "никах что это",
+        "count": "101"
+      },
+      {
+        "phrase": "анчутка",
+        "count": "21"
+      },
+      {
+        "phrase": "anikv",
+        "count": "53"
+      },
+      {
+        "phrase": "армяк это",
+        "count": "1"
+      }
+    ]
+  }
+}

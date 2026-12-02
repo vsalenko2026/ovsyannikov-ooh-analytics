@@ -1,0 +1,68 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:16:02+00:00",
+    "region_name": "Томская область",
+    "region_type": "campaign"
+  },
+  "request": {
+    "phrase": "ovsyannikov",
+    "regions": [
+      "11353"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 50
+  },
+  "response": {
+    "totalCount": "1",
+    "results": [
+      {
+        "phrase": "ovsyannikov",
+        "count": "1"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "ashnikko",
+        "count": "29"
+      },
+      {
+        "phrase": "кгшники",
+        "count": "1"
+      },
+      {
+        "phrase": "щаница",
+        "count": "4"
+      },
+      {
+        "phrase": "анастасян",
+        "count": "597"
+      },
+      {
+        "phrase": "пюник",
+        "count": "1"
+      },
+      {
+        "phrase": "irynakournikova",
+        "count": "12"
+      },
+      {
+        "phrase": "1сник",
+        "count": "1"
+      },
+      {
+        "phrase": "яишницу",
+        "count": "9"
+      },
+      {
+        "phrase": "евгеника",
+        "count": "297"
+      },
+      {
+        "phrase": "янико",
+        "count": "7"
+      }
+    ]
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:16:15+00:00",
+    "region_name": "Костромская область",
+    "region_type": "campaign"
+  },
+  "request": {
+    "phrase": "овсянников мыло",
+    "regions": [
+      "10699"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 200
+  },
+  "response": {
+    "totalCount": "4",
+    "results": [
+      {
+        "phrase": "овсянников мыло",
+        "count": "4"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "дегтярное мыло",
+        "count": "271"
+      },
+      {
+        "phrase": "хозяйственное мыло",
+        "count": "386"
+      },
+      {
+        "phrase": "шило на мыло",
+        "count": "28"
+      },
+      {
+        "phrase": "овсяный кисель польза",
+        "count": "6"
+      },
+      {
+        "phrase": "дегтярное мыло для чего",
+        "count": "16"
+      },
+      {
+        "phrase": "кто муж марго овсянниковой",
+        "count": "2"
+      },
+      {
+        "phrase": "марсельское мыло",
+        "count": "26"
+      },
+      {
+        "phrase": "soap ui",
+        "count": "2"
+      },
+      {
+        "phrase": "soap skin",
+        "count": "4"
+      },
+      {
+        "phrase": "можно ли мыться дегтярным мылом",
+        "count": "1"
+      },
+      {
+        "phrase": "perolite мыло",
+        "count": "4"
+      },
+      {
+        "phrase": "можно ли умываться дегтярным мылом",
+        "count": "1"
+      }
+    ]
+  }
+}

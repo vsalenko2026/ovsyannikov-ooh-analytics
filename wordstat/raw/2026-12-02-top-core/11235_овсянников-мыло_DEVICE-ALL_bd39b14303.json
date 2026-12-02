@@ -1,0 +1,84 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:16:21+00:00",
+    "region_name": "Алтайский край",
+    "region_type": "campaign"
+  },
+  "request": {
+    "phrase": "овсянников мыло",
+    "regions": [
+      "11235"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 200
+  },
+  "response": {
+    "totalCount": "1",
+    "results": [
+      {
+        "phrase": "овсянников мыло",
+        "count": "1"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "дегтярное мыло",
+        "count": "735"
+      },
+      {
+        "phrase": "хозяйственное мыло",
+        "count": "1102"
+      },
+      {
+        "phrase": "шило на мыло",
+        "count": "56"
+      },
+      {
+        "phrase": "овсяный кисель польза",
+        "count": "11"
+      },
+      {
+        "phrase": "дегтярное мыло для чего",
+        "count": "83"
+      },
+      {
+        "phrase": "кто муж марго овсянниковой",
+        "count": "3"
+      },
+      {
+        "phrase": "марсельское мыло",
+        "count": "8"
+      },
+      {
+        "phrase": "soap ui",
+        "count": "4"
+      },
+      {
+        "phrase": "soap skin",
+        "count": "9"
+      },
+      {
+        "phrase": "можно ли мыться дегтярным мылом",
+        "count": "1"
+      },
+      {
+        "phrase": "perolite мыло",
+        "count": "2"
+      },
+      {
+        "phrase": "можно ли умываться дегтярным мылом",
+        "count": "4"
+      },
+      {
+        "phrase": "мыло сейвгард",
+        "count": "1"
+      },
+      {
+        "phrase": "можно ли мыть лицо дегтярным мылом",
+        "count": "4"
+      }
+    ]
+  }
+}

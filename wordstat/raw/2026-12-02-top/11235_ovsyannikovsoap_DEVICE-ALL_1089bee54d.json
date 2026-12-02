@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:15:50+00:00",
+    "region_name": "Алтайский край",
+    "region_type": "campaign"
+  },
+  "request": {
+    "phrase": "ovsyannikovsoap",
+    "regions": [
+      "11235"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 50
+  },
+  "response": {
+    "results": [
+      {
+        "phrase": "ovsyannikovsoap"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru крем"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru мыло"
+      },
+      {
+        "phrase": "ovsyannikovsoap ru мыло крем"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "ты моя",
+        "count": "59738"
+      },
+      {
+        "phrase": "армяк",
+        "count": "77"
+      },
+      {
+        "phrase": "пассия это",
+        "count": "68"
+      },
+      {
+        "phrase": "давай со мной за звездами",
+        "count": "251"
+      },
+      {
+        "phrase": "бессарабия это",
+        "count": "78"
+      },
+      {
+        "phrase": "никах это",
+        "count": "640"
+      },
+      {
+        "phrase": "нука все вместе 8сезон",
+        "count": "15"
+      },
+      {
+        "phrase": "анчоусы что это такое",
+        "count": "17"
+      },
+      {
+        "phrase": "упячка",
+        "count": "13"
+      },
+      {
+        "phrase": "мацерация это",
+        "count": "37"
+      },
+      {
+        "phrase": "единственная моя",
+        "count": "766"
+      },
+      {
+        "phrase": "мы живем под собою не чуя страны",
+        "count": "16"
+      },
+      {
+        "phrase": "никах что это",
+        "count": "146"
+      },
+      {
+        "phrase": "анчутка что это",
+        "count": "10"
+      },
+      {
+        "phrase": "анчутка",
+        "count": "93"
+      },
+      {
+        "phrase": "anikv",
+        "count": "65"
+      },
+      {
+        "phrase": "армяк это",
+        "count": "17"
+      }
+    ]
+  }
+}

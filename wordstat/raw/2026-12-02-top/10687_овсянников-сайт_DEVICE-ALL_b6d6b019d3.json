@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "fetched_at": "2026-12-02T16:15:18+00:00",
+    "region_name": "Ивановская область",
+    "region_type": "campaign"
+  },
+  "request": {
+    "phrase": "овсянников сайт",
+    "regions": [
+      "10687"
+    ],
+    "devices": [
+      "DEVICE_ALL"
+    ],
+    "numPhrases": 50
+  },
+  "response": {
+    "totalCount": "3",
+    "results": [
+      {
+        "phrase": "овсянников сайт",
+        "count": "3"
+      },
+      {
+        "phrase": "овсянников официальный сайт",
+        "count": "1"
+      },
+      {
+        "phrase": "пасека овсянникова официальный сайт",
+        "count": "1"
+      }
+    ],
+    "associations": [
+      {
+        "phrase": "портал 23",
+        "count": "10"
+      },
+      {
+        "phrase": "веб страница это",
+        "count": "49"
+      },
+      {
+        "phrase": "нфмо портал личный кабинет",
+        "count": "4"
+      },
+      {
+        "phrase": "веб портал",
+        "count": "26"
+      },
+      {
+        "phrase": "мв портал личный кабинет",
+        "count": "2"
+      },
+      {
+        "phrase": "веб страница",
+        "count": "508"
+      }
+    ]
+  }
+}

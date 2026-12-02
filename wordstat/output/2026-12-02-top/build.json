@@ -1,0 +1,10 @@
+{
+  "raw_dir": "/home/user/ovsyannikov-ooh-analytics/wordstat/raw/2026-12-02-top",
+  "rows": 2004,
+  "nested": 463,
+  "associations": 1541,
+  "phrases": 8,
+  "regions": 24,
+  "top_csv": "/home/user/ovsyannikov-ooh-analytics/wordstat/output/2026-12-02-top/wordstat_top.csv",
+  "top_xlsx": "/home/user/ovsyannikov-ooh-analytics/wordstat/output/2026-12-02-top/wordstat_top.xlsx"
+}
