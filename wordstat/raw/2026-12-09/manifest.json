@@ -1,0 +1,50 @@
+{
+  "run_date": "2026-12-09",
+  "planned": 96,
+  "fetched": 0,
+  "from_cache": 0,
+  "errors": [
+    {
+      "call": "Тюменская область · овсянников мыло · DEVICE_ALL",
+      "error": "dynamics: HTTP 401: {\"code\":16, \"message\":\"The apikey has expired 2026-12-08T16:28:27Z. Now 2026-12-09T09:08:14.874391802Z, which is more than PT10M later\", \"details\":[{\"@type\":\"type.googleapis.com/google.rpc.RequestInfo\", \"requestId\":\"375234f6-66d0-4a63-af0b-7bba0ff3fe68\"}]}"
+    },
+    {
+      "call": "Волгоградская область · овсянников мыло · DEVICE_ALL",
+      "error": "dynamics: HTTP 401: {\"code\":16, \"message\":\"The apikey has expired 2026-12-08T16:28:27Z. Now 2026-12-09T09:08:15.490865711Z, which is more than PT10M later\", \"details\":[{\"@type\":\"type.googleapis.com/google.rpc.RequestInfo\", \"requestId\":\"1e1c582a-819f-4b52-9a43-d8c30172828c\"}]}"
+    },
+    {
+      "call": "Воронежская область · овсянников мыло · DEVICE_ALL",
+      "error": "dynamics: HTTP 401: {\"code\":16, \"message\":\"The apikey has expired 2026-12-08T16:28:27Z. Now 2026-12-09T09:08:16.089084096Z, which is more than PT10M later\", \"details\":[{\"@type\":\"type.googleapis.com/google.rpc.RequestInfo\", \"requestId\":\"0552b828-a397-4503-b28b-0939333e3fef\"}]}"
+    },
+    {
+      "call": "Республика Мордовия · овсянников мыло · DEVICE_ALL",
+      "error": "dynamics: HTTP 401: {\"code\":16, \"message\":\"The apikey has expired 2026-12-08T16:28:27Z. Now 2026-12-09T09:08:16.659887761Z, which is more than PT10M later\", \"details\":[{\"@type\":\"type.googleapis.com/google.rpc.RequestInfo\", \"requestId\":\"d3ba83a7-8948-4817-a807-c00872b70b4e\"}]}"
+    },
+    {
+      "call": "Рязанская область · овсянников мыло · DEVICE_ALL",
+      "error": "dynamics: HTTP 401: {\"code\":16, \"message\":\"The apikey has expired 2026-12-08T16:28:27Z. Now 2026-12-09T09:08:17.265035885Z, which is more than PT10M later\", \"details\":[{\"@type\":\"type.googleapis.com/google.rpc.RequestInfo\", \"requestId\":\"54017edd-7478-4862-b765-96da48c1e195\"}]}"
+    }
+  ],
+  "stopped_early": "5 неудачных вызовов подряд на 5-м из 96",
+  "period": "PERIOD_WEEKLY",
+  "from_date": "2026-03-30",
+  "to_date": "2026-12-06",
+  "phrases": [
+    "овсянников мыло",
+    "овсянников косметика",
+    "овсянников купить",
+    "овсянников крем",
+    "овсянников сайт",
+    "овсянников тайный советник",
+    "ovsyannikovsoap",
+    "ovsyannikov"
+  ],
+  "devices": [
+    "DEVICE_ALL"
+  ],
+  "regions": 24,
+  "http_calls": 5,
+  "billable_calls": 0,
+  "retries": 0,
+  "cost_rub": 0.0
+}
